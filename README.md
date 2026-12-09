@@ -2,7 +2,7 @@
 
 Linux Node.js & NPM Installation Suite
 
-"Version" (https://img.shields.io/badge/Version-1.0.0-blue)
+"Version" <p>https://img.shields.io/badge/Version-1.0.0-blue</p>
 "Platform" (https://img.shields.io/badge/Platform-Linux-purple)
 "Language" (https://img.shields.io/badge/Language-Bash-green)
 
