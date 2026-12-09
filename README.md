@@ -1,90 +1,89 @@
-🔴 NPM_INSTALLER
+<div align="center">
 
-Linux Node.js & NPM Installation Suite
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200&section=header&text=NPM_INSTALLER&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Linux%20Node.js%20%26%20NPM%20Installation%20Suite&descAlignY=58&descSize=18" width="100%" alt="NPM_INSTALLER Banner" />
 
-<p align="center">
-  <a href="https://github.com/tokemekiai" target="_blank">
-    <img src="https://img.shields.io/badge/Owner-Elijah%20Atienza%20(CEO)-blue?style=for-the-badge">
-  </a>
+  <p>
+    <a href="https://github.com/tokemekiai" target="_blank">
+      <img src="https://img.shields.io/badge/Owner-Elijah%20Atienza%20(CEO)-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Owner">
+    </a>
+    <a href="https://nodejs.org/en/download" target="_blank">
+      <img src="https://img.shields.io/badge/Suite-The%20Shadow%20Group%20NPM-6E40C9?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Suite">
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=61597279555344" target="_blank">
+      <img src="https://img.shields.io/badge/Company-TokemekiAi-FF6B00?style=for-the-badge&logo=probot&logoColor=white" alt="Company">
+    </a>
+  </p>
 
-  <a href="https://nodejs.org/en/download?utm_source=chatgpt.com" target="_blank">
-    <img src="https://img.shields.io/badge/Install-The%20Shadow%20Group%20Npm-purple?style=for-the-badge">
-  </a>
+  <p>
+    <img src="https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash">
+    <img src="https://img.shields.io/badge/Platform-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+    <img src="https://img.shields.io/badge/Runtime-Node.js%20%7C%20NPM-CB3837?style=flat-square&logo=npm&logoColor=white" alt="NPM">
+    <img src="https://img.shields.io/badge/Release-2026-blue?style=flat-square" alt="Release">
+  </p>
 
-  <a href="https://www.facebook.com/profile.php?id=61597279555344" target="_blank">
-    <img src="https://img.shields.io/badge/Company-TokemekiAi-orange?style=for-the-badge">
-  </a>
-</p>
-
-👑 Developer
-
-- Name: Elijah Atienza
-- Position: CEO
-- Company: TokemekiAi
-- Community: The Shadow Group
-
-📌 About
-
-NPM_INSTALLER is a Bash-based Linux utility for installing and managing Node.js, NPM, and JavaScript packages.
-
-⚙️ Features
-
-- Install Node.js and NPM
-- Install and remove packages
-- Global package management
-- Initialize projects
-- Install dependencies
-- Update packages
-- Security audits
-- NPM diagnostics
-- Package search
-- Installation logs
-
-🐉 Supported Systems
-
-- Kali Linux
-- Arch Linux
-- Ubuntu
-- Debian
-- Fedora
-- Manjaro
-- Alpine Linux
-- openSUSE
-
-📥 Installation
-
-git clone https://github.com/tokemekiai/NPM-Installer.git
-cd NPM_INSTALLER
-chmod +x NPM_INSTALLER.sh
-./NPM_INSTALLER.sh
-
-⚠️ Warnings
-
-- Review packages before installation.
-- Avoid running unknown scripts as root.
-- Use trusted NPM registries.
-- Back up important projects.
-- Package audits cannot guarantee complete security.
-
-📜 Usage Policy
-
-For legitimate software development, Linux administration, and educational purposes only.
-
-Users are responsible for the packages they install.
-
-📚 References
-
-- https://nodejs.org/
-- https://www.npmjs.com/
-- https://docs.npmjs.com/
-- https://archlinux.org/
-
-⚖️ Disclaimer
-
-Independent community project. Not officially affiliated with NPM, Node.js, Arch Linux, or Kali Linux.
+</div>
 
 ---
 
-© 2026 Elijah Atienza | TokemekiAi
+## 📌 About
 
-Powered by The Shadow Group.
+**NPM_INSTALLER** is an automated, Bash-based Linux utility engineered to streamline the installation, configuration, and management of **Node.js**, **NPM**, and JavaScript packages across major Linux distributions.
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700" alt="Divider">
+</div>
+
+## 👑 Developer & Leadership
+
+| Role | Details |
+| :--- | :--- |
+| **Developer & Owner** | **Elijah Atienza** |
+| **Position** | Chief Executive Officer (CEO) |
+| **Company** | [TokemekiAi](https://www.facebook.com/profile.php?id=61597279555344) |
+| **Community** | The Shadow Group |
+
+---
+
+## ⚙️ Core Features
+
+* 🚀 **One-Click Runtime Setup:** Automated installation of Node.js and NPM.
+* 📦 **Package Control:** Install, update, and remove local or global packages effortlessly.
+* 🛠️ **Project Initialization:** Quick-start scaffolding for new JavaScript/Node projects.
+* 🔍 **Registry Search:** Search NPM packages directly from your Linux terminal.
+* 🛡️ **Security Audits:** Run built-in vulnerability checks on project dependencies.
+* 🩺 **NPM Diagnostics:** Troubleshoot cache, environment paths, and broken dependencies.
+* 📝 **Installation Logs:** Detailed logging for tracking setups and debugging errors.
+
+---
+
+## 🐉 Supported Linux Distributions
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux">
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora">
+  <img src="https://img.shields.io/badge/Manjaro-35BF5C?style=for-the-badge&logo=manjaro&logoColor=white" alt="Manjaro">
+  <img src="https://img.shields.io/badge/Alpine_Linux-0D597F?style=for-the-badge&logo=alpinelinux&logoColor=white" alt="Alpine Linux">
+  <img src="https://img.shields.io/badge/openSUSE-73BA25?style=for-the-badge&logo=opensuse&logoColor=white" alt="openSUSE">
+</p>
+
+---
+
+## 📥 Installation & Usage
+
+Run the following commands in your terminal to clone and launch the suite:
+
+```bash
+# 1. Clone the repository
+git clone [https://github.com/tokemekiai/NPM-Installer.git](https://github.com/tokemekiai/NPM-Installer.git)
+
+# 2. Navigate into the project directory
+cd NPM-Installer
+
+# 3. Grant execution permissions
+chmod +x NPM_INSTALLER.sh
+
+# 4. Run the installer
+./NPM_INSTALLER.sh
