@@ -53,7 +53,7 @@ NPM_INSTALLER is a Bash-based Linux utility for installing and managing Node.js,
 
 📥 Installation
 
-git clone https://github.com/tokemekiai/NPM_INSTALLER.git
+git clone https://github.com/tokemekiai/NPM-Installer.git
 cd NPM_INSTALLER
 chmod +x NPM_INSTALLER.sh
 ./NPM_INSTALLER.sh
