@@ -15,7 +15,10 @@
   </p>
 
   <p>
+     <a href="https://en.wikipedia.org/wiki/Bash_(Unix_shell)" target="_blank">
     <img src="https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash">
+     </a>
+    
     <img src="https://img.shields.io/badge/Platform-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
     <img src="https://img.shields.io/badge/Runtime-Node.js%20%7C%20NPM-CB3837?style=flat-square&logo=npm&logoColor=white" alt="NPM">
     <img src="https://img.shields.io/badge/Release-2026-blue?style=flat-square" alt="Release">
