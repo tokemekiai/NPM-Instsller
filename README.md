@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200&section=header&text=NPM_INSTALLER&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Linux%20Node.js%20%26%20NPM%20Installation%20Suite&descAlignY=58&descSize=18" width="100%" alt="NPM_INSTALLER Banner" src="assets/NPM_INSTALLER_ Linux Node.js Automation.png" />
+  <img width="100%" alt="NPM_INSTALLER Banner" src="assets/NPM_INSTALLER_ Linux Node.js Automation.png" />
 
   <p>
     <a href="https://github.com/tokemekiai" target="_blank">
