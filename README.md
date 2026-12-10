@@ -67,14 +67,30 @@
 ## 🐉 Supported Linux Distributions
 
 <p align="left">
+  <a href="https://www.kali.org/ target="_blank">
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
+  </a>
+  <a href="https://archlinux.org/" target="_blank">
   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux">
+  </a>
+  <a href="https://ubuntu.com/" target="_blank">
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
+  </a>
+  <a href="https://www.debian.org/" target="_blank">
   <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
+  </a>
+  <a href="https://fedoraproject.org/" target="_blank">
   <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora">
+  </a>
+  <a href="https://manjaro.org/" target="_blank">
   <img src="https://img.shields.io/badge/Manjaro-35BF5C?style=for-the-badge&logo=manjaro&logoColor=white" alt="Manjaro">
+  </a>
+  <a href="https://alpinelinux.org/" target="_blank">
   <img src="https://img.shields.io/badge/Alpine_Linux-0D597F?style=for-the-badge&logo=alpinelinux&logoColor=white" alt="Alpine Linux">
+  </a>
+  <a href="https://www.opensuse.org/" target="_blank">
   <img src="https://img.shields.io/badge/openSUSE-73BA25?style=for-the-badge&logo=opensuse&logoColor=white" alt="openSUSE">
+  </a>
 </p>
 
 ---
