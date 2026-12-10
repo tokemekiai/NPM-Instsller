@@ -18,10 +18,15 @@
      <a href="https://en.wikipedia.org/wiki/Bash_(Unix_shell)" target="_blank">
     <img src="https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash">
      </a>
-    
+     <a href="https://www.linuxfromscratch.org/" target="_blank">
     <img src="https://img.shields.io/badge/Platform-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+     </a>
+    <a href="https://nodejs.org/en" target="_blank">
     <img src="https://img.shields.io/badge/Runtime-Node.js%20%7C%20NPM-CB3837?style=flat-square&logo=npm&logoColor=white" alt="NPM">
+    </a>
+    <a href="https://www.turbogeek.co.uk/install-linux-for-beginners/" target="_blank">
     <img src="https://img.shields.io/badge/Release-2026-blue?style=flat-square" alt="Release">
+    </a>
   </p>
 
 </div>
