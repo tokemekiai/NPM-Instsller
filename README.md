@@ -67,7 +67,7 @@
 ## 🐉 Supported Linux Distributions
 
 <p align="left">
-  <a href="https://www.kali.org/ target="_blank">
+  <a href="https://www.kali.org/" target="_blank">
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux">
   </a>
   <a href="https://archlinux.org/" target="_blank">
